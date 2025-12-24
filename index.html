@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>คำถามชวนคุยกับเพื่อน</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Kodchasan:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Kodchasan', sans-serif;
+      background: linear-gradient(135deg, #fde68a, #fbcfe8);
+      min-height: 100vh;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #db2777;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #64748b;
+      margin-bottom: 25px;
+    }
+
+    .qa-item {
+      background: #fff1f2;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      overflow: hidden;
+    }
+
+    .question {
+      padding: 15px 20px;
+      cursor: pointer;
+      font-weight: 600;
+      color: #9d174d;
+    }
+
+    .answer {
+      padding: 0 20px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.4s ease;
+      color: #444;
+    }
+
+    .answer.show {
+      max-height: 150px;
+      padding: 15px 20px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>💬 คำถามไว้ถามเพื่อน 💬</h1>
+    <p class="subtitle">กดคำถาม แล้วให้เพื่อนตอบกัน!</p>
+
+    <div class="qa-item">
+      <div class="question">🧋 ถ้าเลือกเครื่องดื่มได้ 1 อย่างทั้งชีวิต จะเลือกอะไร</div>
+      <div class="answer">ตอบของเพื่อนตรงนี้ ✍️</div>
+    </div>
+
+    <div class="qa-item">
+      <div class="question">🎮 เกมที่เล่นแล้วไม่เบื่อเลยคือเกมอะไร</div>
+      <div class="answer">ตอบของเพื่อนตรงนี้ ✍️</div>
+    </div>
+
+    <div class="qa-item">
+      <div class="question">🍕 ชอบกินของคาวหรือของหวานมากกว่ากัน</div>
+      <div class="answer">ตอบของเพื่อนตรงนี้ ✍️</div>
+    </div>
+
+    <div class="qa-item">
+      <div class="question">🌴 ถ้าได้ไปเที่ยวฟรี 1 ที่ อยากไปที่ไหน</div>
+      <div class="answer">ตอบของเพื่อนตรงนี้ ✍️</div>
+    </div>
+
+    <div class="qa-item">
+      <div class="question">😴 เป็นคนนอนดึกหรือคนนอนเร็ว</div>
+      <div class="answer">ตอบของเพื่อนตรงนี้ ✍️</div>
+    </div>
+
+    <footer>
+      ✨ เว็บคำถามชวนคุยกับเพื่อน ✨
+    </footer>
+  </div>
+
+  <script>
+    const questions = document.querySelectorAll(".question");
+
+    questions.forEach(q => {
+      q.addEventListener("click", () => {
+        const answer = q.nextElementSibling;
+        answer.classList.toggle("show");
+      });
+    });
+  </script>
+
+</body>
+</html>
